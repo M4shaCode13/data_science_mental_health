@@ -1,0 +1,49 @@
+Are you self-employed?                                                                                                                             0.000000
+How many employees does your company or organization have?                                                                                         6.559665
+Is your employer primarily a tech company/organization?                                                                                            6.559665
+Does your employer provide mental health benefits as part of healthcare coverage?                                                                  6.559665
+Do you know the options for mental health care available under your employer-provided coverage?                                                   14.724355
+Has your employer ever formally discussed mental health (for example, as part of a wellness campaign or other official communication)?             6.559665
+Does your employer offer resources to learn more about mental health concerns and options for seeking help?                                        6.559665
+Is your anonymity protected if you choose to take advantage of mental health or substance abuse treatment resources provided by your employer?     6.559665
+If a mental health issue prompted you to request a medical leave from work, asking for that leave would be:                                        6.559665
+Do you think that discussing a mental health disorder with your employer would have negative consequences?                                         6.559665
+Do you think that discussing a physical health issue with your employer would have negative consequences?                                          6.559665
+Would you feel comfortable discussing a mental health disorder with your coworkers?                                                                6.559665
+Would you feel comfortable discussing a mental health disorder with your direct supervisor(s)?                                                     6.559665
+Do you feel that your employer takes mental health as seriously as physical health?                                                                6.559665
+Have you heard of or observed negative consequences for co-workers who have been open about mental health issues in your workplace?                6.559665
+Do you have previous employers?                                                                                                                    0.000000
+Have your previous employers provided mental health benefits?                                                                                      0.000000
+Were you aware of the options for mental health care provided by your previous employers?                                                          0.000000
+Did your previous employers ever formally discuss mental health (as part of a wellness campaign or other official communication)?                  0.000000
+Did your previous employers provide resources to learn more about mental health issues and how to seek help?                                       0.000000
+Was your anonymity protected if you chose to take advantage of mental health or substance abuse treatment resources with previous employers?       0.000000
+Do you think that discussing a mental health disorder with previous employers would have negative consequences?                                    0.000000
+Do you think that discussing a physical health issue with previous employers would have negative consequences?                                     0.000000
+Would you have been willing to discuss a mental health issue with your previous co-workers?                                                        0.000000
+Would you have been willing to discuss a mental health issue with your direct supervisor(s)?                                                       0.000000
+Did you feel that your previous employers took mental health as seriously as physical health?                                                      0.000000
+Did you hear of or observe negative consequences for co-workers with mental health issues in your previous workplaces?                             0.000000
+Would you be willing to bring up a physical health issue with a potential employer in an interview?                                                0.000000
+Why or why not?                                                                                                                                   17.027216
+Would you bring up a mental health issue with a potential employer in an interview?                                                                0.000000
+Why or why not?.1                                                                                                                                 15.282624
+Do you feel that being identified as a person with a mental health issue would hurt your career?                                                   0.000000
+Do you think that team members/co-workers would view you more negatively if they knew you suffered from a mental health issue?                     0.000000
+How willing would you be to share with friends and family that you have a mental illness?                                                          0.000000
+Have you observed or experienced an unsupportive or badly handled response to a mental health issue in your current or previous workplace?         2.861130
+Do you have a family history of mental illness?                                                                                                    0.000000
+Have you had a mental health disorder in the past?                                                                                                 0.000000
+Do you currently have a mental health disorder?                                                                                                    0.000000
+Have you been diagnosed with a mental health condition by a medical professional?                                                                  0.000000
+Have you ever sought treatment for a mental health issue from a mental health professional?                                                        0.000000
+If you have a mental health issue, do you feel that it interferes with your work when being treated effectively?                                   0.000000
+If you have a mental health issue, do you feel that it interferes with your work when NOT being treated effectively?                               0.000000
+What is your age?                                                                                                                                  0.000000
+What is your gender?                                                                                                                               0.209351
+What country do you live in?                                                                                                                       0.000000
+What country do you work in?                                                                                                                       0.000000
+Which of the following best describes your work position?                                                                                          0.000000
+Do you work remotely?                                                                                                                              0.000000
+dtype: float64
